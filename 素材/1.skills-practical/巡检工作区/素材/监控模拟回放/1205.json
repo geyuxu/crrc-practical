@@ -1,0 +1,92 @@
+{
+  "site": "F01",
+  "asset": "P-101",
+  "point": "B01",
+  "as_of": "2026-10-13 12:05",
+  "items": [
+    {
+      "id": "T01",
+      "metric": "vibration",
+      "value": 4.8,
+      "unit": "mm/s"
+    },
+    {
+      "id": "T02",
+      "metric": "temperature",
+      "value": 69,
+      "unit": "degC"
+    },
+    {
+      "id": "T03",
+      "metric": "voltage",
+      "value": 389,
+      "unit": "V"
+    },
+    {
+      "id": "T04",
+      "metric": "load",
+      "value": 74,
+      "unit": "%"
+    },
+    {
+      "id": "T05",
+      "metric": "pressure",
+      "value": 0.31,
+      "unit": "MPa"
+    },
+    {
+      "id": "T06",
+      "metric": "speed",
+      "value": 1478,
+      "unit": "rpm"
+    },
+    {
+      "id": "T07",
+      "metric": "flow",
+      "value": 238,
+      "unit": "m3/h"
+    },
+    {
+      "id": "T08",
+      "metric": "current",
+      "value": 116,
+      "unit": "A"
+    },
+    {
+      "id": "T09",
+      "metric": "power",
+      "value": 62.4,
+      "unit": "kW"
+    },
+    {
+      "id": "T10",
+      "metric": "runtime",
+      "value": 4.08,
+      "unit": "h"
+    },
+    {
+      "id": "T11",
+      "metric": "run_state",
+      "value": "运行",
+      "unit": ""
+    },
+    {
+      "id": "T12",
+      "metric": "alarm_state",
+      "value": "仍激活",
+      "unit": ""
+    },
+    {
+      "id": "T13",
+      "metric": "alarm_id",
+      "value": "A02",
+      "unit": ""
+    },
+    {
+      "id": "T14",
+      "metric": "alarm_started",
+      "value": "11:56",
+      "unit": ""
+    }
+  ]
+}
