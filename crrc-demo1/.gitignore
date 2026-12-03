@@ -1,0 +1,13 @@
+# Java
+*.class
+
+# Python
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+
+# IDE
+.idea/
+.vscode/
